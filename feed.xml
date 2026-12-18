@@ -12,10 +12,22 @@
     <itunes:image href=""/>
     <itunes:category text="Arts"/>
     <itunes:explicit>false</itunes:explicit>
-    <lastBuildDate>Fri, 11 Dec 2026 14:16:58 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 18 Dec 2026 16:55:12 +0000</lastBuildDate>
     <item>
-      <title>Die Hard with Anna Korhbluh</title>
-      <description>The Comfort Zone: writer and film scholar, Anna Korbbluh leads Colm Tóibín and Luke Clancy through the lift shafts and aircon ducts of the Nakatomi Plaza, as the team clamber over Bruce Willis' breakthrough, would-be 1988 Christmas comfort movie, Die Hard.</description>
+      <title>Culture File Debate: Three Books to Save the Planet</title>
+      <description>Climate thinkers and activists Mary Robinson, Sadhbh O'Neill and John Gibbons each champion one book to offer direction and inspiration in the climate emergency. Recorded live at the Dublin Book Festival, November 2026.</description>
+      <link>https://omny.fm/shows/culture-file/culture-file-debate-three-books-to-save-the-planet</link>
+      <guid isPermaLink="false">relay-60789</guid>
+      <pubDate>Fri, 18 Dec 2026 15:54:19 +0000</pubDate>
+      <enclosure url="https://traffic.omny.fm/d/clips/c7d3b33c-f943-4afb-8665-b0b200e579f7/eb7dd890-b52e-474f-9488-b2bc010664ad/8c68036f-94d8-476a-b1c0-b52401061ce5/audio.mp3?utm_source=Podcast&amp;in_playlist=d81ee6a1-2826-4fe8-83f2-b2bc010664d0" length="58655279" type="audio/mpeg"/>
+      <itunes:image href="https://www.omnycontent.com/d/clips/c7d3b33c-f943-4afb-8665-b0b200e579f7/eb7dd890-b52e-474f-9488-b2bc010664ad/8c68036f-94d8-476a-b1c0-b52401061ce5/image.jpg?t=1797609269&amp;size=Large"/>
+      <itunes:duration>3663</itunes:duration>
+      
+      <itunes:author>Luke Clancy</itunes:author>
+    </item>
+    <item>
+      <title>Die Hard with Anna Kornbluh</title>
+      <description>The Comfort Zone: writer and film scholar, Anna Kornbluh leads Colm Tóibín and Luke Clancy through the lift shafts and aircon ducts of the Nakatomi Plaza, as the team clamber over Bruce Willis' breakthrough, would-be 1988 Christmas comfort movie, Die Hard.</description>
       <link>https://omny.fm/shows/culture-file/die-hard-with-anna-korhbluh</link>
       <guid isPermaLink="false">relay-59679</guid>
       <pubDate>Fri, 11 Dec 2026 14:05:32 +0000</pubDate>
